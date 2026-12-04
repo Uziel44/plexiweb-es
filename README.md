@@ -1,15 +1,15 @@
-# Plexiweb España
+# Plexiweb (es.plexiweb.app)
 
-Landing page de Plexiweb para vender webs en España. Sitio estático (HTML/CSS/JS), sin build y sin backend.
+Landing page de Plexiweb para vender webs, con precios en USD. Sitio estático (HTML/CSS/JS), sin build y sin backend.
 
-Es la versión para España de la web argentina (`../plexiweb/plexiweb`): español de España (tú), precios en euros, textos legales para RGPD/LOPDGDD/LSSI-CE y banner de cookies conforme a la AEPD.
+Es la versión internacional en español de la web argentina (`web.plexi.com.ar`): trato de tú, sin referencias a un país concreto, precios en USD, textos legales genéricos y banner de cookies con consentimiento previo. Se publica con GitHub Pages desde la rama `main` (el dominio está en `CNAME`).
 
 ## Estructura
 
 ```
 index.html          punto de entrada
-aviso-legal.html    aviso legal (LSSI-CE art. 10)
-privacidad.html     política de privacidad y cookies (RGPD + LOPDGDD)
+aviso-legal.html    aviso legal
+privacidad.html     política de privacidad y cookies
 terminos.html       términos y condiciones
 css/style.css       estilos
 css/legal.css       estilos de las páginas legales
@@ -19,16 +19,13 @@ assets/             logo, fondos y capturas del portfolio
 
 ## Antes de publicar: pendientes
 
-Busca estos marcadores y sustitúyelos (`grep -rn "XXXXXXXXX\|legal-dato\|plexiweb.es" .`):
+Busca estos marcadores y sustitúyelos (`grep -rn "legal-dato" .`):
 
 | Marcador | Dónde | Qué poner |
 |---|---|---|
-| `34XXXXXXXXX` | `index.html` (enlaces `wa.me`) | Tu WhatsApp con prefijo, sin `+` ni espacios |
-| `+34XXXXXXXXX` | `index.html` (JSON-LD) | Tu teléfono en formato `+34600111222` |
-| `<span class="legal-dato">…` | `aviso-legal.html`, `privacidad.html`, `terminos.html` | Titular, NIF/CIF, domicilio, email, ciudad de jurisdicción, datos del Registro Mercantil si eres sociedad |
-| `plexiweb.es` | `index.html`, legales, `robots.txt`, `sitemap.xml` | Tu dominio definitivo |
+| `<span class="legal-dato">…` | `aviso-legal.html`, `privacidad.html`, `terminos.html` | Titular, identificación fiscal, domicilio, email, país y ciudad de jurisdicción, datos de registro si es una sociedad |
 | `GTM_ID = ''` | `js/script.js` → `initCookieBanner()` | ID de tu contenedor de Google Tag Manager. Vacío = no se carga analítica |
-| `assets/og-image.png` | `index.html` (Open Graph) | Imagen 1200×630 de la web de España |
+| `assets/og-image.png` | `index.html` (Open Graph) | Imagen 1200×630 del hero (regenerar si cambia el texto) |
 
 Los textos legales son una plantilla de partida, no asesoría legal: conviene que los revise un profesional.
 

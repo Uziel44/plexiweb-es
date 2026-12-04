@@ -3,4 +3,4 @@ Content-Signal: ai-train=yes, search=yes, ai-input=yes
 User-agent: *
 Allow: /
 
-Sitemap: https://plexiweb.es/sitemap.xml
+Sitemap: https://es.plexiweb.app/sitemap.xml

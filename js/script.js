@@ -243,7 +243,7 @@ function initMobileNav() {
 }
 
 /**
- * Banner de cookies (RGPD + LSSI-CE, criterio de la AEPD):
+ * Banner de cookies con consentimiento previo:
  * - Antes de que la persona elija, no se carga nada que no sea estrictamente
  *   necesario: Google Tag Manager se inyecta solo con el consentimiento de analítica.
  * - "Aceptar" y "Rechazar" tienen el mismo peso visual y el interruptor de
@@ -259,7 +259,7 @@ function initCookieBanner() {
   const analyticsToggle = document.getElementById('cookie-analytics-toggle');
   if (!banner) return;
 
-  // ID del contenedor de Google Tag Manager de la web de España (formato 'GTM-XXXXXXX').
+  // ID del contenedor de Google Tag Manager de esta web (formato 'GTM-XXXXXXX').
   // Vacío = no se carga analítica aunque la persona acepte.
   const GTM_ID = '';
   const STORAGE_KEY = 'plexiweb-es-cookie-consent';
