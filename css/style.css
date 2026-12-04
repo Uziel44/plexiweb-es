@@ -303,6 +303,17 @@ section[id] { scroll-margin-top: 80px; }
   overflow: hidden;
 }
 
+/* Título del portfolio con el botón al lado; si no entra en una línea, el botón baja y queda centrado. */
+.portfolio-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 20px;
+  margin: 0 0 32px;
+}
+.portfolio-head .section-title { margin: 0; }
+
 .portfolio-columns {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -414,6 +425,8 @@ section[id] { scroll-margin-top: 80px; }
   flex-direction: column;
   gap: 8px;
 }
+
+.proceso-link { margin-top: 20px; }
 
 .proceso-extra { margin-top: 24px; }
 .proceso-extra-title {
